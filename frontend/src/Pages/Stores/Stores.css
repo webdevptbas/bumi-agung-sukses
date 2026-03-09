@@ -1,0 +1,53 @@
+.store-container {
+    background-color: #f2eeeb;
+    padding: 0;
+}
+
+.store-background {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    background-image: url('../../Images/Stores/stores.webp');
+    background-size: cover;
+    background-position: top;
+    background-repeat: no-repeat;
+    height: 50vh;
+    padding: 60px 20px;
+    text-align: center;
+    justify-content: center;
+    border-radius: 0 0 16px 16px;
+    overflow: hidden;
+  }
+  
+  .store-background::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    /* backdrop-filter: blur(5px); */
+    background: rgba(0, 0, 0, 0.65);
+    z-index: 0;
+  }
+  
+  .store-background > * {
+    position: relative;
+    z-index: 1;
+  }
+
+  .main-store-title {
+    text-align: center;
+    font-weight: bold;
+    color: white;
+}
+
+.main-store-subtitle {
+    text-align: center;
+    color: white;
+    padding: 20px 15vw;
+    font-style: italic;
+  }
+
+  @media (max-width:768px) {
+    .main-store-subtitle{
+      padding: 20px 0;
+    }
+  }

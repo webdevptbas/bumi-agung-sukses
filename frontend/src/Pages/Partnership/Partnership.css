@@ -1,0 +1,157 @@
+.partnership-layout {
+  min-height: 85vh;
+}
+
+.main-partnership-container,
+.partnership-activation-container {
+  padding: 0;
+}
+
+.partnership-background {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  background-image: url("../../Images/partnership.webp");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 50vh;
+  padding: 60px 20px;
+  text-align: center;
+  justify-content: center;
+  border-radius: 0 0 16px 16px;
+  overflow: hidden;
+}
+
+.partnership-background::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  backdrop-filter: blur(3px);
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 0;
+}
+
+.partnership-background > * {
+  position: relative;
+  z-index: 1;
+}
+
+.main-partnership-title {
+  text-align: center;
+  font-weight: bold;
+  color: white;
+}
+
+.main-partnership-subtitle {
+  text-align: center;
+  color: white;
+  padding: 20px 0;
+  font-style: italic;
+}
+
+.partnership-container {
+  display: grid;
+  justify-content: center;
+  align-items: center;
+  grid-template-columns: repeat(1, 1fr);
+  padding: 40px 40px;
+  background-color: #f2eeeb;
+}
+
+.island-buttons {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  margin: 0 0 20px 0;
+}
+
+.island-buttons-item {
+  margin: 0 10px 0 0;
+}
+
+.island-buttons-item:hover,
+.ant-btn-variant-solid:hover {
+  border-color: white !important;
+  background-color: rgb(175, 0, 0) !important;
+  color: white !important;
+}
+
+.island-buttons-item.active-button,
+.ant-btn-primary {
+  background-color: #a31d1d;
+  color: #e5d0ac;
+  border-color: #e5d0ac !important;
+}
+
+.map-container {
+  margin: 0 0 20px 0;
+  padding: 20px;
+  border: solid 1px #a31d1d;
+}
+
+/* store list style */
+.store-list-container {
+  padding: 20px;
+}
+
+.city-section {
+  margin-bottom: 60px;
+}
+
+.city-title {
+  margin-bottom: 20px;
+}
+
+.store-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px 100px;
+}
+
+.store-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border: 1px solid #6d2323;
+  border-radius: 8px;
+  padding: 40px;
+  background-color: white;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+  min-height: 30vh;
+}
+
+.store-name {
+  margin-bottom: 8px;
+}
+
+.store-address {
+  color: black;
+}
+
+@media (max-width: 768px) {
+  .partnership-container {
+    padding: 40px 20px 0 20px;
+  }
+
+  .island-buttons {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+  }
+
+  .island-buttons-item {
+    margin: 0;
+  }
+
+  .store-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .store-card {
+    min-height: 10vh;
+    padding: 20px;
+    justify-content: start;
+  }
+}

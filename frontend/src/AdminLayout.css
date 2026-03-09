@@ -1,0 +1,34 @@
+.admin-logo {
+    height: 50px;
+    display: flex;
+    color: #A31D1D;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    font-weight: bold;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  }
+  
+  .admin-header {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 0 20px;
+    background: #fff;
+  }
+  
+  .admin-content {
+    padding: 20px;
+    background-color: #f0f2f5;
+    min-height: 100vh;
+  }
+  
+/* ant styling override */
+
+.ant-layout-sider-children {
+  background-color: #E5D0AC;
+}
+
+.ant-layout-sider-trigger {
+  background-color: #A31D1D !important;
+}

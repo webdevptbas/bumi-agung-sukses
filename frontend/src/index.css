@@ -1,0 +1,175 @@
+@font-face {
+  font-family: "Funnel Display";
+  src: url("./Fonts/FunnelDisplay-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900; /* Adjust based on font file range */
+  font-style: normal;
+  font-display: swap;
+}
+
+body {
+  margin: 0;
+  font-family: "Funnel Display", cursive;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* BASIC STYLING */
+.layout {
+  min-height: 90vh;
+}
+
+.container {
+  padding: 40px 40px;
+}
+
+.title {
+  font-size: 44px;
+  color: #a31d1d;
+  font-weight: bold;
+  cursor: default;
+  animation: popup 1s ease forwards;
+  margin: 0 0;
+  font-family: "Funnel Display";
+}
+
+.title2 {
+  font-size: 40px;
+  color: #a31d1d;
+  font-weight: bold;
+  cursor: default;
+  animation: popup 1s ease forwards;
+  margin: 0 0;
+  font-family: "Funnel Display";
+}
+
+.title3 {
+  font-size: 36px;
+  color: #a31d1d;
+  font-weight: bold;
+  cursor: default;
+  animation: popup 1s ease forwards;
+  margin: 0 0;
+  font-family: "Funnel Display";
+}
+
+.subtitle {
+  font-size: 18px;
+  text-align: justify;
+  padding: 20px 0;
+  cursor: default;
+  animation: popup 1s ease forwards;
+  animation-delay: 0.3s;
+  opacity: 0;
+  margin: 0 0;
+  font-family: "Funnel Display";
+}
+
+.button {
+  border: 1px solid #a31d1d;
+  border-radius: 8px;
+  height: fit-content;
+  width: fit-content;
+  padding: 8px;
+  color: #a31d1d;
+  cursor: pointer;
+  box-shadow: 0 0 10px rgba(163, 29, 29, 0.2);
+  font-family: "Funnel Display";
+}
+
+.button:hover {
+  background-color: #a31d1d !important;
+  color: white !important;
+  border-color: #7a1414 !important; /* Darker red for a subtle effect */
+  box-shadow: 0 0 10px rgba(163, 29, 29, 0.6);
+}
+
+.button-primary {
+  border: 1px solid #a31d1d;
+  border-radius: 8px;
+  height: fit-content;
+  width: fit-content;
+  padding: 8px;
+  background-color: #a31d1d;
+  color: white;
+  cursor: pointer;
+  box-shadow: 0 0 10px rgba(163, 29, 29, 0.6);
+}
+
+.button-primary:hover {
+  background-color: #6d2323 !important;
+  color: #e5d0ac !important;
+  border-color: #a31d1d !important;
+}
+
+.inverted {
+  direction: rtl;
+}
+
+/* color palette
+light beige - FEF9E1
+dark beige - E5D0AC
+red - A31D1D
+dark red - 6D2323 */
+
+/* Keyframes for the pop-up animation */
+@keyframes popup {
+  0% {
+    /* transform: scale(0.5); */
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  50% {
+    /* transform: scale(1.2); */
+    opacity: 0.8;
+  }
+  100% {
+    /* transform: scale(1); */
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* Standardized class for popup animation */
+.popup-animation {
+  animation: popup 1s ease forwards;
+}
+
+.popup-animation-delayed {
+  animation: popup 1s ease forwards;
+  animation-delay: 0.3s;
+}
+
+/* Optional: Make the animation play only when the element is visible */
+.popup-hidden {
+  opacity: 0;
+  transform: scale(0.5);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.popup-visible {
+  opacity: 1;
+  transform: scale(1);
+  animation: popup 0.8s ease-in-out;
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 20px;
+  }
+
+  .title {
+    font-size: 30px;
+  }
+
+  .title2 {
+    font-size: 26px;
+  }
+
+  .title3 {
+    font-size: 22px;
+  }
+
+  .subtitle {
+    font-size: 14px;
+  }
+}

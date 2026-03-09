@@ -1,0 +1,46 @@
+.card-body {
+    border: 1px solid #A31D1D;
+    min-height: 400px;
+    max-width: 400px;
+    margin: 20px 0;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.card-body img {
+    width: 100%; /* Makes image fill the card */
+    height: 200px; /* Adjust height to maintain aspect ratio */
+    object-fit: cover; /* Ensures image covers without stretching */
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+
+.card-content {
+    padding: 20px 20px;
+}
+
+.date-button-container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.title-container {
+    align-items: start;
+}
+
+.author, .date {
+    font-style: italic;
+    color: darkgray;
+    cursor: default;
+}
+
+.card-title {
+    font-size: 20px;
+    text-align: justify;
+}
+
+.card-subtitle {
+    font-size: 12px;
+}

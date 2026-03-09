@@ -1,0 +1,37 @@
+.brand-filter {
+  padding: 40px 80px 0;
+  display: flex;
+  gap: 10px;
+}
+
+/* .brand-button {
+  cursor: pointer;
+  padding: 8px 16px;
+  border: 1px solid;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  background-color: #ffffff;
+  border-color: #000000;
+  color: #000000;
+} */
+
+/* .brand-active-button {
+  cursor: pointer;
+  padding: 8px 16px;
+  border: 1px solid;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  background-color: #ffffff;
+  border-color: #a31d1d;
+  color: #a31d1d;
+} */
+
+@media (max-width: 768px) {
+  .brand-filter {
+    padding: 40px 40px 0;
+  }
+}

@@ -1,0 +1,46 @@
+.about-layout {
+  min-height: 85vh;
+}
+
+/* .main-container {
+  padding: 40px 40px 0 40px;
+} */
+
+.main-about-us-title, .vision-title, .mission-title {
+  text-align: center;
+  font-weight: bold;
+}
+
+.main-about-us-subtitle {
+  text-align: justify;
+  color: black;
+  padding: 20px 15vw;
+}
+
+.vision-subtitle, .mission-subtitle {
+  text-align: justify;
+  color: black;
+}
+
+.mission-subtitle {
+  text-align: left;
+  color: black;
+}
+
+.mission-item {
+  margin: 0 0 18px 0;
+}
+
+.vision-subtitle, .mission-subtitle {
+  padding: 20px 15vw;
+}
+
+@media(max-width: 768px){
+  .main-container, .vision-mission-container{
+    padding: 40px 20px 0 20px;
+  }
+
+  .main-about-us-subtitle, .vision-subtitle, .mission-subtitle {
+    padding: 20px 20px;
+  }
+}

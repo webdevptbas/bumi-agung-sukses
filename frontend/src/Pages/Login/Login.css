@@ -1,0 +1,42 @@
+.login-container {
+  max-width: 300px;
+  max-height: 300px;
+  margin: 25vh auto;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.login-card {
+  box-shadow: 15px 15px 30px #6D2323;
+}
+
+.ant-card-head {
+  background-color: #6D2323 !important;
+  color: #E5D0AC !important;
+}
+
+input {
+  display: block;
+  width: 100%;
+  margin: 10px 0;
+  padding: 8px;
+}
+
+/* .ant-btn {
+  background-color: #a31d1d;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+} */
+
+.ant-input-outlined:focus-within, .ant-input-outlined:hover {
+    border-color: #a31d1d !important;
+}
+
+.error {
+  color: red;
+  font-size: 14px;
+}
+

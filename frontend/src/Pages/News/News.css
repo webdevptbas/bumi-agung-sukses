@@ -1,0 +1,14 @@
+.news-layout {
+    min-height: 80vh;
+  }
+
+  .main-news-container {
+    padding: 40px 40px 0 40px;
+  }
+
+  .news-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    justify-content: space-between;
+    gap: 0 40px;
+  }
