@@ -119,11 +119,11 @@ const HomePage = () => {
             Ruko Bumi Permata Indah Blok R1 No. 18 <br /> Jl. Raden Saleh No. 18
             RT. 001 RW. 012 <br />
             Karang Mulya - Karang Tengah, Tangerang
-            <br />Banten
+            <br />
+            Banten
           </>
         }
         postCode={15157}
-        telp={"(021) 3889 3049"}
         email={"hr@bumiagungsukses.com"}
         mapSrc={
           "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.5207225617237!2d106.72190447413085!3d-6.19481296068825!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f7001b1b2297%3A0xf4e914439e80fce7!2sPT.%20BUMI%20AGUNG%20SUKSES!5e0!3m2!1sid!2sid!4v1736318600730!5m2!1sid!2sid"
