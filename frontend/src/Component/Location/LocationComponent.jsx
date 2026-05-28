@@ -11,7 +11,6 @@ const LocationComponent = ({
   title,
   address,
   postCode,
-  telp,
   email,
   mapSrc,
   mapTitle,
@@ -22,7 +21,6 @@ const LocationComponent = ({
         <h1 className="title">{title}</h1>
         <p className="subtitle location-subtitle">
           {address} - {postCode}
-          {telp ? <p>Telp. {telp}</p> : <p />}
           {email ? <p>Email: {email}</p> : <p />}
         </p>
       </div>
