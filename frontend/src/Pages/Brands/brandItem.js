@@ -14,12 +14,12 @@ import Spectrum from "../../Images/Brands/Spectrum.png";
 import Tactic from "../../Images/Brands/Tactic.png";
 import Pinarello from "../../Images/Brands/Pinarello.png";
 import Fizik from "../../Images/Brands/Fizik.png";
-import Smith from "../../Images/Brands/Smith.png";
+// import Smith from "../../Images/Brands/Smith.png";
 import CeramicSpeed from "../../Images/Brands/Ceramic Speed.png";
 import Moon from "../../Images/Brands/Moon.png";
 import Santini from "../../Images/Brands/Santini.png";
 import CBear from "../../Images/Brands/C bear.png";
-import Velox from "../../Images/Brands/Velox.png";
+// import Velox from "../../Images/Brands/Velox.png";
 import Guee from "../../Images/Brands/Guee.png";
 import Halo from "../../Images/Brands/Halo.png";
 import Locallegend from "../../Images/Brands/locallegend.png";
@@ -32,6 +32,9 @@ import Oxdog from "../../Images/Brands/Oxdog.png";
 import Pulse from "../../Images/Brands/Pulse.png";
 import RoyalPadel from "../../Images/Brands/RoyalPadel.png";
 import Siux from "../../Images/Brands/Siux.png";
+import Look from "../../Images/Brands/look.png";
+import MucOff from "../../Images/Brands/mucoff.png";
+import Ergon from "../../Images/Brands/ergon6.png";
 
 import brandLocalLegend from "../../Videos/brandLocalLegend.mp4";
 import brandComum from "../../Videos/brandComum.mp4";
@@ -73,8 +76,6 @@ const brands = [
   // type:"cycling",alt: "Continental" },
   // { src: Fizik,
   // type:"cycling",alt: "Fizik" },
-  // { src: Garmin,
-  // type:"cycling",alt: "Garmin" },
   // { src: Guee,
   // type:"cycling",alt: "Guee" },
   { src: Halo, type: "cycling", alt: "Halo" },
@@ -104,15 +105,19 @@ const brands = [
     type: "cycling",
     alt: "Santini",
   },
-  // { src: Shimano,
-  // type:"cycling",alt: "Shimano" },
+
   { src: Siux, type: "padel", alt: "Siux" },
-  { src: Smith, type: "cycling", alt: "Smith" },
+  // { src: Smith, type: "cycling", alt: "Smith" },
   // { src: Specialized,
   // type:"cycling",alt: "Specialized" },
   { src: Spectrum, type: "cycling", alt: "Spectrum" },
   { src: Tactic, type: "cycling", alt: "Tactic" },
-  { src: Velox, type: "cycling", alt: "Velox" },
+  // { src: Velox, type: "cycling", alt: "Velox" },
+  { src: Look, type: "cycling", alt: "Look" },
+  { src: MucOff, type: "cycling", alt: "Muc-Off" },
+  { src: Ergon, type: "cycling", alt: "Ergon" },
+  { src: Shimano, type: "cycling", alt: "Shimano" },
+  { src: Garmin, type: "cycling", alt: "Garmin" },
   // { src: Vittoria,
   // type:"cycling",alt: "Vittoria" },
   // { src: Wahoo,
